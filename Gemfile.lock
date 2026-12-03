@@ -72,7 +72,7 @@ GEM
       racc
     prism (2.1.0)
     racc (1.8.1)
-    rack (3.2.8)
+    rack (3.2.9)
     rails-dom-testing (2.2.0)
       activesupport (>= 5.0.0)
       minitest
