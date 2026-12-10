@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Setup Ruby
-        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f
+        uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4
         with:
           ruby-version: '3.3'
           bundler-cache: true
@@ -25,7 +25,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Setup Ruby
-        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f
+        uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4
         with:
           ruby-version: '3.3'
           bundler-cache: true
@@ -38,7 +38,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Setup Ruby
-        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f
+        uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4
         with:
           ruby-version: '3.3'
           bundler-cache: true
@@ -51,7 +51,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Setup Ruby
-        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f
+        uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4
         with:
           ruby-version: '3.3'
           bundler-cache: true
