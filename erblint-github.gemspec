@@ -18,7 +18,7 @@ Gem::Specification.new do |s|
 
   s.add_development_dependency "erb_lint", "~> 0.9.0"
   s.add_development_dependency "minitest", "~> 5.26.0"
-  s.add_development_dependency "mocha", "~> 3.1.0"
+  s.add_development_dependency "mocha", "~> 4.0.0"
   s.add_development_dependency "rake", "~> 13.4.2"
 
   s.add_development_dependency "rubocop", "= 1.93.0"
